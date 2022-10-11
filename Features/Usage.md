@@ -1,4 +1,6 @@
-## How to use
+# Usage
+
+## Download
 
 Download the latest Release:
 
@@ -9,21 +11,17 @@ There are two types of package:
 * `APKToolBoxGUI-${VERSION}-with-JRE.zip` This package contains JRE already, you do not need to download JRE individually. This package can only work on Windows.
 * `APKToolBoxGUI-${VERSION}-without-JRE.zip` This package does not contain JRE, if your PC has installed JRE(9+), this package is recommended. This package can work on all platforms(Windows/Linux/Mac).
 
-### Recover password
+## Details for each feature
 
-**Breadcrumb Navigation**
+### Recover password
 
 `File->Recover File Password`
 
 ### Convert between different character encodings
 
-**Breadcrumb Navigation**
-
 `File->Convert Encoding`
 
 ### Convert between different OS types
-
-**Breadcrumb Navigation**
 
 `File->Convert OS Pattern`
 
@@ -32,8 +30,6 @@ There are two types of package:
 ![SimpleTraditional](https://raw.githubusercontent.com/wiki/jiangxincode/ApkToolBoxGUI/SimpleTraditional_01.png)
 
 ### Calculate and Compare File Hash
-
-**Breadcrumb Navigation**
 
 `File->Check Summary`
 
@@ -45,8 +41,6 @@ There are two types of package:
 ![DuplicateFile](https://raw.githubusercontent.com/wiki/jiangxincode/ApkToolBoxGUI/DuplicateFile_02.png)
 
 ### Convert between time formats
-
-**Breadcrumb Navigation**
 
 `Convert->Time`
 
@@ -62,8 +56,6 @@ There are two types of package:
 
 ### Convert between different base
 
-**Breadcrumb Navigation**
-
 `Convert->Base`
 
 ![BaseConvert](https://raw.githubusercontent.com/wiki/jiangxincode/ApkToolBoxGUI/BaseConvert_en.gif)
@@ -74,7 +66,7 @@ There are two types of package:
 
 Using third-party tools to decompile package like jar, aar, war, apk, dex and so on.
 
-**Dependencies**
+#### Dependencies
 
 | Name         | Version        | Website                                        | License    |
 |--------------|----------------|------------------------------------------------|------------|
