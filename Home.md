@@ -11,6 +11,7 @@ ApkToolBoxGUI 是一款功能强大、界面友好、开源免费的多功能工
 ApkToolBoxGUI 项目欢迎广大开发者、技术爱好者参与贡献。你可以提交代码、反馈 bug、提出新功能建议。你的每一个 Star 都是对项目最大的支持和鼓励！
 
 - [GitHub 项目主页](https://github.com/jiangxincode/ApkToolBoxGUI)
+- [Gitee 项目主页(会定时从Github同步内容)](https://gitee.com/jiangxinnju/ApkToolBoxGUI)
 - [功能文档与使用教程](https://jiangxincode.github.io/ApkToolBoxGUI/index.html)
 - [问题反馈与建议](https://github.com/jiangxincode/ApkToolBoxGUI/issues)
 
@@ -184,6 +185,10 @@ Android 开发者常常需要分析 APK 文件，提取资源或进行二次开�
 3. 按需选择功能模块，享受高效工作体验
 
 ---
+
+## Communication Group(交流群)
+
+![QQ Group](https://raw.githubusercontent.com/wiki/jiangxincode/ApkToolBoxGUI/QQ_Group.png)
 
 ## 结语
 
